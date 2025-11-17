@@ -1,0 +1,12 @@
+body {
+    width: 350px;
+    font-family: sans-serif;
+    padding: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 300px;
+    margin-top: 10px;
+    font-size: 13px;
+}
